@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buat Zenefer 💌</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Quicksand:wght@400;600;700&family=Dancing+Script:wght@700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <!-- CURSOR -->
+  <div id="cursor">
+    <div id="cursor-dot"></div>
+    <div id="cursor-ring"></div>
+  </div>
+
+  <!-- BACKGROUND -->
+  <div class="bg">
+    <div class="bg-grad"></div>
+    <div class="petals-wrap" id="petals"></div>
+  </div>
+
+  <!-- ════════════════════════════════════════
+     SCENE 1 — WELCOME + INPUT NAMA & UMUR
+════════════════════════════════════════ -->
+  <div class="scene" id="s1">
+    <div class="glass fadein">
+      <div class="prog-bar">
+        <div class="prog-fill" style="width:14%"></div>
+      </div>
+      <div class="steps">
+        <div class="step-dot on"></div>
+        <div class="step-dot"></div>
+        <div class="step-dot"></div>
+        <div class="step-dot"></div>
+        <div class="step-dot"></div>
+        <div class="step-dot"></div>
+        <div class="step-dot"></div>
+      </div>
+
+      <div class="doll-stage">
+        <div class="doll-aura"></div>
+        <span class="star-l">🌸</span>
+        <svg class="doll-svg" viewBox="0 0 130 130" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="65" cy="40" rx="34" ry="32" fill="#c2185b" />
+          <ellipse cx="40" cy="26" rx="11" ry="9" fill="#ad1457" />
+          <ellipse cx="65" cy="18" rx="15" ry="10" fill="#c2185b" />
+          <ellipse cx="90" cy="26" rx="11" ry="9" fill="#ad1457" />
+          <ellipse cx="50" cy="12" rx="9" ry="6" fill="#f06292" />
+          <ellipse cx="80" cy="12" rx="9" ry="6" fill="#f06292" />
+          <ellipse cx="65" cy="13" rx="17" ry="7" fill="#f06292" opacity=".85" />
+          <circle cx="65" cy="13" r="5" fill="#e91e8c" />
+          <ellipse cx="65" cy="49" rx="27" ry="27" fill="#ffd7d7" />
+          <g class="eye-l" style="transform-origin:55px 47px;animation:blink 3.5s ease-in-out infinite;">
+            <ellipse cx="55" cy="47" rx="5" ry="6" fill="#2d0a18" />
+            <circle cx="56.5" cy="45.5" r="1.5" fill="#fff" />
+            <circle cx="54" cy="49" r="1" fill="#fff" opacity=".5" />
+          </g>
+          <g class="eye-r" style="transform-origin:75px 47px;animation:blink 3.5s ease-in-out infinite .2s;">
+            <ellipse cx="75" cy="47" rx="5" ry="6" fill="#2d0a18" />
+            <circle cx="76.5" cy="45.5" r="1.5" fill="#fff" />
+            <circle cx="74" cy="49" r="1" fill="#fff" opacity=".5" />
+          </g>
+          <ellipse cx="46" cy="55" rx="7" ry="4" fill="#ffb3c6" opacity=".75" />
+          <ellipse cx="84" cy="55" rx="7" ry="4" fill="#ffb3c6" opacity=".75" />
+          <ellipse cx="65" cy="53" rx="2" ry="1.5" fill="#e8a0a0" />
+          <path d="M57 61 Q65 70 73 61" stroke="#e91e8c" stroke-width="2.5" fill="none" stroke-linecap="round" />
+          <rect x="43" y="74" width="44" height="42" rx="18" fill="#f48fb1" />
+          <circle cx="54" cy="88" r="3" fill="#fff" opacity=".45" />
+          <circle cx="67" cy="83" r="2.5" fill="#fff" opacity=".4" />
+          <circle cx="75" cy="93" r="2" fill="#fff" opacity=".35" />
+          <text x="63" y="106" font-size="10" text-anchor="middle" opacity=".7">♡</text>
+          <ellipse cx="31" cy="90" rx="9" ry="17" fill="#f48fb1" transform="rotate(-12 31 90)" />
+          <ellipse cx="99" cy="90" rx="9" ry="17" fill="#f48fb1" transform="rotate(12 99 90)" />
+          <circle cx="25" cy="106" r="8" fill="#ffd7d7" />
+          <circle cx="105" cy="106" r="8" fill="#ffd7d7" />
+          <text x="21" y="111" font-size="10">💕</text>
+          <ellipse cx="54" cy="120" rx="8" ry="10" fill="#f06292" />
+          <ellipse cx="76" cy="120" rx="8" ry="10" fill="#f06292" />
+          <ellipse cx="54" cy="128" rx="10" ry="5" fill="#c2185b" />
+          <ellipse cx="76" cy="128" rx="10" ry="5" fill="#c2185b" />
+        </svg>
+        <span class="star-r">✨</span>
+      </div>
+
+      <div class="brand">Hiii, kamu! 🌸</div>
+      <p class="tagline">Ada sesuatu spesial yang aku siapkan buat kamu~</p>
+
+      <div class="field">
+        <label>💖 Nama kamu siapa?</label>
+        <input type="text" id="iName" placeholder="Tulis nama cantik kamu..." maxlength="30" autocomplete="off" />
+      </div>
+      <div class="field">
+        <label>🎂 Umur kamu 16 kan,aku tau kok</label>
+        <input type="number" id="iAge" placeholder="isi aja ya" min="1" max="99" autocomplete="off" />
+      </div>
+      <button class="btn" id="btnS1">Mulai yuk~ 💌</button>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════
+     SCENE 2 — WARNA FAVORIT
+════════════════════════════════════════ -->
+  <div class="scene gone" id="s2">
+    <div class="glass fadein">
+      <div class="prog-bar">
+        <div class="prog-fill" style="width:28%"></div>
+      </div>
+      <div class="steps">
+        <div class="step-dot"></div>
+        <div class="step-dot on"></div>
+        <div class="step-dot"></div>
+        <div class="step-dot"></div>
+        <div class="step-dot"></div>
+        <div class="step-dot"></div>
+        <div class="step-dot"></div>
+      </div>
+
+      <p class="sec-label">🎨 Warna favorit kamu?</p>
+      <p class="sec-sub">Pilih yang paling mewakili kamu — aku sudah tau sih, tapi mau mastiin 😏</p>
+
+      <div class="choice-grid">
+        <div class="choice-card" data-val="pink" onclick="pickColor(this)">
+          <span class="choice-icon">🩷</span>
+          <div class="choice-label">Pink</div>
+          <div class="choice-sub">Manis & lembut</div>
+        </div>
+        <div class="choice-card" data-val="red" onclick="pickColor(this)">
+          <span class="choice-icon">❤️</span>
+          <div class="choice-label">Merah</div>
+          <div class="choice-sub">Berani & kuat</div>
+        </div>
+        <div class="choice-card" data-val="purple" onclick="pickColor(this)">
+          <span class="choice-icon">💜</span>
+          <div class="choice-label">Ungu</div>
+          <div class="choice-sub">Misterius & elegan</div>
+        </div>
+        <div class="choice-card" data-val="blue" onclick="pickColor(this)">
+          <span class="choice-icon">💙</span>
+          <div class="choice-label">Biru</div>
+          <div class="choice-sub">Tenang & damai</div>
+        </div>
+      </div>
+      <div id="colorReact" class="reveal-box"></div>
+      <button class="btn" id="btnS2" style="opacity:.5;pointer-events:none;">Lanjut ➜</button>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════
+     SCENE 3 — HAL FAVORIT (MULTI PILIH)
+════════════════════════════════════════ -->
+  <div class="scene gone" id="s3">
+    <div class="glass fadein">
+      <div class="prog-bar">
+        <div class="prog-fill" style="width:42%"></div>
+      </div>
+      <div class="steps">
+        <div class="step-dot"></div>
+        <div class="step-dot"></div>
+        <div class="step-dot on"></div>
+        <div class="step-dot"></div>
+        <div class="step-dot"></div>
+        <div class="step-dot"></div>
+        <div class="step-dot"></div>
+      </div>
+
+      <p class="sec-label">✨ Hal-hal yang kamu suka?</p>
+      <p class="sec-sub">Pilih semua yang berlaku — aku penasaran kamu masih sama atau udah berubah 🥺</p>
+
+      <div class="choice-grid" id="favGrid">
+        <div class="choice-card" data-fav="boba" onclick="toggleFav(this)">
+          <span class="choice-icon">🧋</span>
+          <div class="choice-label">Boba / Minuman manis</div>
+        </div>
+        <div class="choice-card" data-fav="kucing" onclick="toggleFav(this)">
+          <span class="choice-icon">🐱</span>
+          <div class="choice-label">Kucing / Hewan lucu</div>
+        </div>
+        <div class="choice-card" data-fav="drakor" onclick="toggleFav(this)">
+          <span class="choice-icon">🎬</span>
+          <div class="choice-label">Drakor / Series</div>
+        </div>
+        <div class="choice-card" data-fav="belanja" onclick="toggleFav(this)">
+          <span class="choice-icon">🛍️</span>
+          <div class="choice-label">Belanja / Fashion</div>
+        </div>
+        <div class="choice-card" data-fav="musik" onclick="toggleFav(this)">
+          <span class="choice-icon">🎵</span>
+          <div class="choice-label">Dengerin Musik</div>
+        </div>
+        <div class="choice-card" data-fav="selfie" onclick="toggleFav(this)">
+          <span class="choice-icon">🤳</span>
+          <div class="choice-label">Foto-foto / Selfie</div>
+        </div>
+      </div>
+      <p class="tip">✦ Bisa pilih lebih dari satu ya~</p>
+      <button class="btn" id="btnS3" style="margin-top:.8rem">Lanjut ➜</button>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════
+     SCENE 4 — MAKANAN FAVORIT
+════════════════════════════════════════ -->
+  <div class="scene gone" id="s4">
+    <div class="glass fadein">
+      <div class="prog-bar">
+        <div class="prog-fill" style="width:57%"></div>
+      </div>
+      <div class="steps">
+        <div class="step-dot"></div>
+        <div class="step-dot"></div>
+        <div class="step-dot"></div>
+        <div class="step-dot on"></div>
+        <div class="step-dot"></div>
+        <div class="step-dot"></div>
+        <div class="step-dot"></div>
+      </div>
+
+      <p class="sec-label">🍓 Makanan favorit kamu?</p>
+      <p class="sec-sub">Klik yang paling bikin kamu ngiler, soalnya kita ngga pernah makan bareng 😊</p>
+
+      <div class="choice-grid">
+        <div class="choice-card" data-food="Mie Ayam" onclick="pickFood(this)">
+          <span class="choice-icon">🍜</span>
+          <div class="choice-label">Mie Ayam</div>
+        </div>
+        <div class="choice-card" data-food="Pizza" onclick="pickFood(this)">
+          <span class="choice-icon">🍕</span>
+          <div class="choice-label">Pizza</div>
+        </div>
+        <div class="choice-card" data-food="Sushi" onclick="pickFood(this)">
+          <span class="choice-icon">🍱</span>
+          <div class="choice-label">Sushi / Jepang</div>
+        </div>
+        <div class="choice-card" data-food="Ayam Geprek" onclick="pickFood(this)">
+          <span class="choice-icon">🍗</span>
+          <div class="choice-label">Ayam Geprek</div>
+        </div>
+        <div class="choice-card" data-food="Es Krim" onclick="pickFood(this)">
+          <span class="choice-icon">🍦</span>
+          <div class="choice-label">Es Krim</div>
+        </div>
+        <div class="choice-card" data-food="Dessert" onclick="pickFood(this)">
+          <span class="choice-icon">🍰</span>
+          <div class="choice-label">Dessert / Kue</div>
+        </div>
+      </div>
+      <div id="foodReact" class="reveal-box"></div>
+      <button class="btn" id="btnS4" style="opacity:.5;pointer-events:none;margin-top:.6rem">Lanjut ➜</button>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════
+     SCENE 5 — KENANGAN + LAGU
+════════════════════════════════════════ -->
+  <div class="scene gone" id="s5">
+    <div class="glass fadein">
+      <div class="prog-bar">
+        <div class="prog-fill" style="width:71%"></div>
+      </div>
+      <div class="steps">
+        <div class="step-dot"></div>
+        <div class="step-dot"></div>
+        <div class="step-dot"></div>
+        <div class="step-dot"></div>
+        <div class="step-dot on"></div>
+        <div class="step-dot"></div>
+        <div class="step-dot"></div>
+      </div>
+
+      <p class="sec-label">💭 Kenangan kita...</p>
+      <p class="sec-sub">Aku masih inget semua momen ini. Geser buat lihat~ 🥺</p>
+
+      <div class="mem-slider">
+        <div class="mem-track" id="memTrack">
+          <div class="mem-card">
+            <span class="mem-emoji">☀️</span>
+            <div class="mem-title">Waktu kita pertama kita chatan</div>
+            <p class="mem-text">Masih inget nggak? Aku selalu nunggu chat dari kamu. selalu nunggu callan dari kamu.
+              kangen banget waktu itu</p>
+          </div>
+          <div class="mem-card">
+            <span class="mem-emoji">🌙</span>
+            <div class="mem-title">Ngobrol sampai tengah malam</div>
+            <p class="mem-text">Kita bisa ngobrol berjam-jam tanpa bosen. Tentang mimpi, kehidupan, hal random — dan aku
+              selalu tunggu chat kamu tiap malam.</p>
+          </div>
+          <div class="mem-card">
+            <span class="mem-emoji">🌧️</span>
+            <div class="mem-title">Waktu kamu lagi sedih</div>
+            <p class="mem-text">Dan aku pengen banget bisa ada disana buat kamu. Ngejagain kamu tuh bukan beban, itu hal
+              yang paling aku mau lakuin.</p>
+          </div>
+          <div class="mem-card">
+            <span class="mem-emoji">🎂</span>
+            <div class="mem-title">Ulang tahun kamu</div>
+            <p class="mem-text">Aku lagi berusaha ngasih ke kamu yang spesial, aku juga lagi giat gerja kok buat ini,
+              hehe ultah mu ternyata tanggal 2 ya bukan 4</p>
+          </div>
+          <div class="mem-card">
+            <span class="mem-emoji">💫</span>
+            <div class="mem-title">Semua momen kecil itu...</div>
+            <p class="mem-text">Yang bikin aku selalu senyum sendirian. Dan sampe sekarang, aku masih senyum tiap liat
+              sesuatu yang ada hubungannya dengan kamu. Itu nggak bisa bohong.</p>
+          </div>
+        </div>
+        <div class="mem-nav" id="memNav"></div>
+        <div class="mem-arrows">
+          <button class="mem-arrow" onclick="memGo(-1)">‹</button>
+          <button class="mem-arrow" onclick="memGo(1)">›</button>
+        </div>
+      </div>
+      <p class="swipe-hint">← geser atau pakai tombol panah →</p>
+
+      <p class="sec-label" style="margin-top:1.2rem">🎵 Lagu yang ngingetin aku ke kamu</p>
+      <div class="song-box" id="songBox" onclick="toggleSong()" style="cursor:none;">
+        <div class="song-vinyl" id="songVinyl"></div>
+        <div class="song-info">
+          <div class="song-title">Hold Me Down</div>
+          <div class="song-artist">Daniel Caesar · Lagu Kita 🌸</div>
+        </div>
+        <button class="song-play" id="songPlayBtn" onclick="event.stopPropagation();toggleSong()">▶</button>
+      </div>
+      <!-- YouTube player (muncul saat play ditekan) -->
+      <div id="ytWrap" style="margin-top:.8rem;border-radius:16px;overflow:hidden;display:none;">
+        <iframe id="ytFrame" width="100%" height="90" src=""
+          data-src="https://www.youtube.com/embed/xBJ4YkQq1i8?autoplay=1&controls=1&rel=0&modestbranding=1&color=white"
+          frameborder="0" allow="autoplay; encrypted-media" allowfullscreen style="border-radius:16px;display:block;">
+        </iframe>
+      </div>
+      <p class="tip" style="text-align:center">✦ Klik vinyl di atas buat putar lagunya 🎵 — terus inget kamu tiap kali
+        lagu ini bunyi 🥺</p>
+
+      <button class="btn" id="btnS5" style="margin-top:1rem">Lanjut ➜</button>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════
+     SCENE 6 — FOTO & SURAT CINTA
+════════════════════════════════════════ -->
+  <div class="scene gone" id="s6">
+    <div class="glass fadein">
+      <div class="prog-bar">
+        <div class="prog-fill" style="width:85%"></div>
+      </div>
+      <div class="steps">
+        <div class="step-dot"></div>
+        <div class="step-dot"></div>
+        <div class="step-dot"></div>
+        <div class="step-dot"></div>
+        <div class="step-dot"></div>
+        <div class="step-dot on"></div>
+        <div class="step-dot"></div>
+      </div>
+
+      <p class="sec-label" id="photoLabel">📸 Kamu, di foto favoritku</p>
+      <div class="photo-section">
+        <div class="photo-frame" id="photoFrame">
+          <!-- 🔧 Kalau mau pakai foto asli, ganti div photo-placeholder ini dengan:
+           <img src="URL_FOTO_ZENIFER" alt="Zenifer"/>
+      -->
+          <img src="zenefer.jpg" alt="zenefer"/>
+          <div class="photo-caption" id="photoCaption">Yang tercantik 🌸</div>
+          <div class="ribbon">🎀</div>
+        </div>
+      </div>
+
+      <p class="sec-label" style="margin-top:1.4rem">📝 Alasan aku kangen kamu...</p>
+      <div id="reasonsList"></div>
+
+      <div class="letter" id="loveLetter">
+        <p id="letterText">Kamu pernah tau nggak, betapa seringnya aku mikirin kamu? Tiap hari. Hal-hal random yang
+          tiba-tiba bikin aku inget kamu. Ketawa kamu, cara kamu ngomong, cara kamu senyum... Aku rindu semuanya.</p>
+        <div class="sign" id="letterSign">— Dari seseorang yang kangen 🌸</div>
+      </div>
+
+      <button class="btn" id="btnS6">Ada yang mau aku tanyain... 💌</button>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════
+     SCENE 7 — PERTANYAAN BALIKAN
+════════════════════════════════════════ -->
+  <div class="scene gone" id="s7">
+    <div class="glass fadein">
+      <div class="prog-bar">
+        <div class="prog-fill" style="width:100%"></div>
+      </div>
+      <div class="steps">
+        <div class="step-dot"></div>
+        <div class="step-dot"></div>
+        <div class="step-dot"></div>
+        <div class="step-dot"></div>
+        <div class="step-dot"></div>
+        <div class="step-dot"></div>
+        <div class="step-dot on"></div>
+      </div>
+
+      <div class="doll-stage">
+        <div class="doll-aura" style="background:radial-gradient(circle,#e91e8c55,transparent 70%)"></div>
+        <span class="star-l">💕</span>
+        <svg class="doll-svg" viewBox="0 0 130 130" xmlns="http://www.w3.org/2000/svg" style="animation-duration:1.6s;">
+          <ellipse cx="65" cy="40" rx="34" ry="32" fill="#c2185b" />
+          <ellipse cx="40" cy="26" rx="11" ry="9" fill="#ad1457" />
+          <ellipse cx="65" cy="18" rx="15" ry="10" fill="#c2185b" />
+          <ellipse cx="90" cy="26" rx="11" ry="9" fill="#ad1457" />
+          <ellipse cx="50" cy="12" rx="9" ry="6" fill="#f06292" />
+          <ellipse cx="80" cy="12" rx="9" ry="6" fill="#f06292" />
+          <ellipse cx="65" cy="13" rx="17" ry="7" fill="#f06292" opacity=".85" />
+          <circle cx="65" cy="13" r="5" fill="#e91e8c" />
+          <ellipse cx="65" cy="49" rx="27" ry="27" fill="#ffd7d7" />
+          <!-- heart eyes -->
+          <text x="47" y="53" font-size="14">❤️</text>
+          <text x="71" y="53" font-size="14">❤️</text>
+          <ellipse cx="46" cy="57" rx="7" ry="4" fill="#ffb3c6" opacity=".9" />
+          <ellipse cx="84" cy="57" rx="7" ry="4" fill="#ffb3c6" opacity=".9" />
+          <path d="M56 64 Q65 75 74 64" stroke="#e91e8c" stroke-width="3" fill="none" stroke-linecap="round" />
+          <rect x="43" y="74" width="44" height="42" rx="18" fill="#f48fb1" />
+          <text x="65" y="100" font-size="14" text-anchor="middle">💖</text>
+          <ellipse cx="31" cy="90" rx="9" ry="17" fill="#f48fb1" transform="rotate(-20 31 90)" />
+          <ellipse cx="99" cy="90" rx="9" ry="17" fill="#f48fb1" transform="rotate(20 99 90)" />
+          <circle cx="23" cy="104" r="8" fill="#ffd7d7" />
+          <circle cx="107" cy="104" r="8" fill="#ffd7d7" />
+          <ellipse cx="54" cy="120" rx="8" ry="10" fill="#f06292" />
+          <ellipse cx="76" cy="120" rx="8" ry="10" fill="#f06292" />
+          <ellipse cx="54" cy="128" rx="10" ry="5" fill="#c2185b" />
+          <ellipse cx="76" cy="128" rx="10" ry="5" fill="#c2185b" />
+        </svg>
+        <span class="star-r">🌸</span>
+      </div>
+
+      <div style="text-align:center;margin-bottom:.6rem">
+        <span class="ntag" id="qNameTag">Zenifer</span>
+      </div>
+
+      <p class="big-q" id="bigQ">Mau balikan sama aku gaa? 🥺</p>
+      <div class="heart-meter">💖💖💖💖💖</div>
+      <p class="sec-sub" id="qSub" style="text-align:center">Udah banyak yang aku ceritain, udah aku tunjukin semua.
+        Sekarang giliran kamu yang jawab~</p>
+
+      <div class="fav-wrap" id="favSummary" style="justify-content:center"></div>
+
+      <div class="btns-q">
+        <button class="btn-yes2" id="btnYes">Iya, mau! 💖</button>
+        <button class="btn-no2" id="btnNo">Ngga ah... 🙅</button>
+      </div>
+      <p class="tip" style="text-align:center;margin-top:.8rem" id="noTip">Pikir-pikir dulu boleh, tapi tombol itu nggak
+        bakal nunggu lama 😏</p>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════
+     SCENE 8 — SUCCESS
+════════════════════════════════════════ -->
+  <div class="scene gone" id="s8">
+    <div class="glass fadein">
+      <div class="big-heart">💖</div>
+      <p class="success-h" id="sTitle">Yeay!! 🎊</p>
+      <div class="firework">🎉 🌸 ✨ 🎀 💕</div>
+
+      <div style="text-align:center;margin:.8rem 0">
+        <span class="badge">✓ Resmi balikan!</span>
+      </div>
+
+      <div class="letter">
+        <p id="sMsg">Makasih udah mau bilang iya. Aku bakal jaga kamu lebih baik dari sebelumnya, itu janji. Sekarang
+          dan seterusnya, aku ada buat kamu. 💖</p>
+        <div class="sign" id="sSign">— Seseorang yang sayang kamu 🌸</div>
+      </div>
+
+      <div class="fav-wrap" id="sFavs" style="justify-content:center;margin:.8rem 0"></div>
+
+      <p style="text-align:center;color:var(--dp);font-weight:800;font-size:.9rem;margin-top:1rem">
+        💌 Pesanmu sudah dikirim!
+      </p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
